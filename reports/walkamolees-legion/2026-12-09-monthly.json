@@ -1,0 +1,141 @@
+{
+  "monthly": [
+    {
+      "month": "2026-10",
+      "inputTokens": 3272,
+      "outputTokens": 1864492,
+      "cacheCreationTokens": 18568086,
+      "cacheReadTokens": 365905930,
+      "totalTokens": 386341780,
+      "totalCost": 117.07436952000003,
+      "modelsUsed": [
+        "claude-haiku-5-5",
+        "claude-sonnet-5-5",
+        "claude-opus-5-5"
+      ],
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-sonnet-5-5",
+          "inputTokens": 2448,
+          "outputTokens": 1507909,
+          "cacheCreationTokens": 17201305,
+          "cacheReadTokens": 263095231,
+          "cost": 84.39677160000005
+        },
+        {
+          "modelName": "claude-opus-5-5",
+          "inputTokens": 766,
+          "outputTokens": 340861,
+          "cacheCreationTokens": 1212819,
+          "cacheReadTokens": 98621052,
+          "cost": 32.60858939999999
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "inputTokens": 58,
+          "outputTokens": 15722,
+          "cacheCreationTokens": 153962,
+          "cacheReadTokens": 4189647,
+          "cost": 0.06900852000000002
+        }
+      ]
+    },
+    {
+      "month": "2026-11",
+      "inputTokens": 65179,
+      "outputTokens": 30143498,
+      "cacheCreationTokens": 220076789,
+      "cacheReadTokens": 9947580386,
+      "totalTokens": 10197865852,
+      "totalCost": 3281.868514000002,
+      "modelsUsed": [
+        "claude-opus-5-5",
+        "claude-fable-5-2",
+        "claude-sonnet-5-5",
+        "claude-haiku-5-5"
+      ],
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "inputTokens": 37391,
+          "outputTokens": 15016024,
+          "cacheCreationTokens": 102640971,
+          "cacheReadTokens": 5601841702,
+          "cost": 1934.0432394000009
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "inputTokens": 8886,
+          "outputTokens": 3320419,
+          "cacheCreationTokens": 25235861,
+          "cacheReadTokens": 2115220961,
+          "cost": 808.2906502
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "inputTokens": 17728,
+          "outputTokens": 10956000,
+          "cacheCreationTokens": 85102349,
+          "cacheReadTokens": 2150725253,
+          "cost": 537.4238538
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "inputTokens": 1174,
+          "outputTokens": 851055,
+          "cacheCreationTokens": 7097608,
+          "cacheReadTokens": 79792470,
+          "cost": 2.1107705999999995
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "inputTokens": 21744,
+      "outputTokens": 10050567,
+      "cacheCreationTokens": 75413357,
+      "cacheReadTokens": 2146947978,
+      "totalTokens": 2232433646,
+      "totalCost": 684.8369603450002,
+      "modelsUsed": [
+        "claude-sonnet-5-5",
+        "claude-haiku-5-5",
+        "claude-opus-5-5"
+      ],
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "inputTokens": 10732,
+          "outputTokens": 3839990,
+          "cacheCreationTokens": 28212607,
+          "cacheReadTokens": 984720666,
+          "cost": 414.8498962
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "inputTokens": 10014,
+          "outputTokens": 5546213,
+          "cacheCreationTokens": 41669349,
+          "cacheReadTokens": 1085395040,
+          "cost": 268.1950345
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "inputTokens": 998,
+          "outputTokens": 664364,
+          "cacheCreationTokens": 5531401,
+          "cacheReadTokens": 76832272,
+          "cost": 1.792029645
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "inputTokens": 90195,
+    "outputTokens": 42058557,
+    "cacheCreationTokens": 314058232,
+    "cacheReadTokens": 12460434294,
+    "totalCost": 4083.779843865002,
+    "totalTokens": 12816641278
+  }
+}
